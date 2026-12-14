@@ -7,12 +7,13 @@ export default function mount({ root, params }) {
   const animation = animate(
     box,
     {
-      x: [0, 140],
+      x: [140, 0],
       rotate: [0, 90],
-      scale: [1, 1.1, 1],
+      scale: [1, 1.2, 1],
     },
     {
       duration: params.duration,
+      rotate: {duration: 2},
       ease: params.ease,
     }
   )
