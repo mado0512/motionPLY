@@ -1,0 +1,89 @@
+.l7-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.l7-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.03em;
+  color: #9892ad;
+}
+
+.l7-counter strong {
+  color: var(--lime);
+  font-weight: 600;
+}
+
+.l7-scroll {
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.025);
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+
+.l7-content {
+  padding: 16px;
+}
+
+.l7-start {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 270px;
+  margin: 0;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #9892ad;
+}
+
+.l7-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-bottom: 24px;
+}
+
+.l7-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 15px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.045);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.l7-num {
+  flex: none;
+  padding-top: 3px;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--lime);
+}
+
+.l7-item h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  color: #f4f2fb;
+}
+
+.l7-item p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.6;
+  color: #9892ad;
+}

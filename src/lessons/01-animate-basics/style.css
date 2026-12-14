@@ -1,0 +1,70 @@
+.l1-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.l1-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 140px;
+  padding-left: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(122, 92, 255, 0.18), rgba(255, 255, 255, 0.02));
+  overflow: hidden;
+}
+
+.l1-track::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.18) 0 6px,
+    transparent 6px 14px
+  );
+}
+
+.l1-mark {
+  position: absolute;
+  top: 50%;
+  width: 1px;
+  height: 12px;
+  margin-top: -6px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.l1-mark-a {
+  left: 49px;
+}
+
+.l1-mark-b {
+  left: 189px;
+}
+
+.l1-box {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #d9ff82 0%, #8be6be 46%, #7a5cff 100%);
+  box-shadow: 0 20px 40px -12px rgba(200, 241, 105, 0.35);
+  will-change: transform;
+}
+
+.l1-box::after {
+  content: "";
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: rgba(15, 14, 21, 0.88);
+}

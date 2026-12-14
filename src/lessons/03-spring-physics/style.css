@@ -1,0 +1,53 @@
+.l3-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.l3-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 112px;
+  padding-left: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  background: linear-gradient(120deg, rgba(200, 241, 105, 0.08), rgba(255, 255, 255, 0.015) 55%);
+  overflow: hidden;
+}
+
+.l3-target {
+  position: absolute;
+  top: 50%;
+  left: 150px;
+  width: 46px;
+  height: 46px;
+  margin-top: -23px;
+  border: 1px dashed rgba(255, 255, 255, 0.28);
+  border-radius: 50%;
+}
+
+.l3-dot {
+  position: relative;
+  z-index: 1;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #f3ffca, #c8f169 38%, #7a5cff 100%);
+  box-shadow: 0 16px 32px -10px rgba(200, 241, 105, 0.45);
+  will-change: transform;
+}
+
+.l3-scale {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: #7b758f;
+  letter-spacing: 0.04em;
+}
+
+.l3-scale span:nth-child(2) {
+  color: #9892ad;
+}

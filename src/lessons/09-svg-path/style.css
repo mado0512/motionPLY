@@ -1,0 +1,46 @@
+.l9-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.l9-svg {
+  width: min(100%, 440px);
+  height: auto;
+  overflow: visible;
+}
+
+.l9-svg * {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.l9-guide {
+  stroke: rgba(255, 255, 255, 0.06);
+  stroke-width: 1px;
+}
+
+.l9-shape {
+  vector-effect: non-scaling-stroke;
+}
+
+.l9-ring {
+  stroke: var(--lime);
+  stroke-width: 4px;
+}
+
+.l9-check {
+  stroke: #f4f2fb;
+  stroke-width: 4px;
+}
+
+.l9-wave {
+  stroke: var(--violet);
+  stroke-width: 4px;
+}
+
+.l9-caption {
+  align-self: stretch;
+}

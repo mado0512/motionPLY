@@ -1,0 +1,89 @@
+.l4-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.l4-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 130px;
+  padding-left: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(122, 92, 255, 0.16), rgba(255, 255, 255, 0.015));
+  overflow: hidden;
+}
+
+.l4-track::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  right: 16px;
+  height: 1px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.16) 0 6px,
+    transparent 6px 14px
+  );
+}
+
+.l4-target {
+  position: absolute;
+  top: 50%;
+  left: 142px;
+  width: 56px;
+  height: 56px;
+  margin-top: -28px;
+  border: 1px dashed rgba(255, 255, 255, 0.24);
+  border-radius: 16px;
+}
+
+.l4-card {
+  position: relative;
+  z-index: 1;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #d9ff82, #7be0c0 50%, #7a5cff);
+  box-shadow: 0 16px 30px -12px rgba(200, 241, 105, 0.4);
+  will-change: transform;
+}
+
+.l4-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.l4-state {
+  margin-left: auto;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--lime);
+  white-space: nowrap;
+}
+
+.l4-scrub-row {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 0 2px 4px;
+}
+
+.l4-scrub-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: #a9a3be;
+}
+
+.l4-readout {
+  color: var(--lime);
+  white-space: nowrap;
+}

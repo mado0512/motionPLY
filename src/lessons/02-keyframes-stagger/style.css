@@ -1,0 +1,47 @@
+.l2-stage {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.l2-dots {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  height: 56px;
+  padding: 0 4px;
+}
+
+.l2-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d9ff82, #7a5cff);
+  box-shadow: 0 8px 18px -8px rgba(200, 241, 105, 0.5);
+}
+
+.l2-progress {
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.l2-bar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #7a5cff, #c8f169);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.l2-label {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  color: #d7d2ea;
+  opacity: 0;
+}

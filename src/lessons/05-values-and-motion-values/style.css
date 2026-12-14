@@ -1,0 +1,79 @@
+.l5-stage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 5vw, 48px);
+}
+
+.l5-ring-wrap {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  flex: none;
+}
+
+.l5-ring {
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+  overflow: visible;
+}
+
+.l5-ring circle {
+  fill: none;
+  stroke-width: 10;
+}
+
+.l5-ring-track {
+  stroke: rgba(255, 255, 255, 0.08);
+}
+
+.l5-progress {
+  stroke: var(--lime);
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 10px rgba(200, 241, 105, 0.35));
+}
+
+.l5-count {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--mono);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  color: #f4f2fb;
+}
+
+.l5-side {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 220px;
+}
+
+.l5-swatch {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background-color: #c8f169;
+  box-shadow: 0 14px 30px -12px rgba(200, 241, 105, 0.35);
+}
+
+.l5-note {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.7;
+  color: #c9c4dc;
+}
+
+.l5-note code {
+  padding: 1px 5px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--lime);
+  font-size: 0.95em;
+}
