@@ -1,6 +1,7 @@
 {
   "version": 1,
   "completed": [
-    "animate-basics"
+    "animate-basics",
+    "keyframes-stagger"
   ]
 }

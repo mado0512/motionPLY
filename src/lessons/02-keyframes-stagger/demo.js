@@ -18,11 +18,18 @@ export default function mount({ root, params }) {
   )
 
   // 2) 数组形式的 animate() 是一条时间线
-  const sequence = animate([
-    [bar, { scaleX: [0, 1] }, { duration: 1.1, ease: "easeInOut" }],
-    [label, { opacity: [0, 1], y: [10, 0] }, { at: "-0.25", duration: 0.5 }],
-  ])
-
+  const sequence = animate(
+    [
+      // within the list is multiple sequence of animation
+      [bar, { scaleX: [0, 1] }, { duration: 3, ease: "easeInOut" }],
+      [
+        label,
+        { opacity: [0, 1], y: [10, 0] },
+        { at: "-0.5", duration: 0.5, ease: "easeInOut" },
+      ],
+    ],
+    { repeat: Infinity, repeatDelay: 0.6 }, // we can give specification to individual animation, but also do a sequence of animation
+  )
   return () => {
     wave.stop()
     sequence.stop()
